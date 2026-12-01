@@ -1,7 +1,7 @@
 {
   "reject": [
     "@types/node",
-    "why-types-node: its major must match the Node runtime major in .nvmrc (24); a higher major only weakens type checking (the TS toolchain accepts newer-Node-only APIs that crash at runtime); bump together with the runtime",
+    "why-types-node: its major must match the Node runtime major in .nvmrc (26); a higher major only weakens type checking (the TS toolchain accepts newer-Node-only APIs that crash at runtime); bump together with the runtime",
     "typescript",
     "why-typescript: 7.0.2 (2026-09-17) fails npm install with ERESOLVE because the TS-ESLint parser (v8.70.0) declares a peer range of typescript >=4.8.4 <6.1.0, and the 7.x package ships Go-built tsgo binaries that make the CircleCI Grype source scan report 16 High Go stdlib CVEs (seen in ml-testing-toolkit-shared-lib); stay on 6.x until TS-ESLint supports 7 and the native binaries are rebuilt on a patched Go",
     "mobx",
@@ -21,6 +21,8 @@
     "mermaid",
     "why-mermaid: 12.0.0 (2026-09-17) pulls chevrotain 11.0-11.2 and lodash-es <=4.17.23 with open High advisories and npm audit offers only the downgrade to 11.17.2 as a fix; stay on the 11.x line until 12.x ships patched parser dependencies",
     "redoc",
-    "why-redoc: 3.0.0 (2026-10-14) is a new renderer: ES-module build, new design and CSS-variable theming, routing that attaches to the host app's router (APIDocViewer renders inside it), and OpenTelemetry usage telemetry on by default; migrate APIDocViewer in a dedicated PR with a runtime check of the rendered docs"
+    "why-redoc: 3.0.0 (2026-10-14) is a new renderer: ES-module build, new design and CSS-variable theming, routing that attaches to the host app's router (APIDocViewer renders inside it), and OpenTelemetry usage telemetry on by default; migrate APIDocViewer in a dedicated PR with a runtime check of the rendered docs",
+    "@testing-library/jest-dom",
+    "why-jest-dom: 8.0.0 declares a peerOptional vitest >=5 <6, so npm install fails with ERESOLVE on this repo's vitest 4.x; move together with vitest 5 (2026-12-01)"
   ]
 }
