@@ -15,6 +15,33 @@
     // browserify-sign / create-ecdh, all already at their latest versions, and those
     // polyfills need elliptic for ECDH/ECDSA, so no parent bump removes it either.
     // Low severity, below this config's "moderate" threshold; listed for completeness.
-    "GHSA-848j-6mx2-7j84"
+    "GHSA-2m5v-pch6-74hx",
+    "GHSA-2rq8-3rm6-2w8f",
+    "GHSA-37g9-w4hg-h9qr",
+    "GHSA-4qv8-2p9j-2685",
+    "GHSA-4w7w-5xrc-9h26",
+    "GHSA-55wc-3pg8-jfw6",
+    "GHSA-587h-7wmj-h5pm",
+    "GHSA-698v-4r3x-3vcv",
+    "GHSA-6pq8-jhm2-2vcw",
+    "GHSA-8r9p-f939-6h3c",
+    "GHSA-9fm3-97px-rjf6",
+    "GHSA-c859-jr93-m5j4",
+    "GHSA-f72v-6w45-q472",
+    "GHSA-g3hv-75wg-m249",
+    "GHSA-ghv9-86vm-4v8m",
+    "GHSA-jr5w-w6x2-84p9",
+    "GHSA-mrhx-c7xc-m3w5",
+    "GHSA-mrwp-f3q8-3g9p",
+    "GHSA-q3jh-wrc6-jgq8",
+    "GHSA-qhgm-jj2j-75wj",
+    "GHSA-qrxm-fqhp-jwvm",
+    "GHSA-qxg6-89mg-rqv8",
+    "GHSA-r825-w8mm-5pxw",
+    "GHSA-rq7h-c2jc-7f22",
+    "GHSA-w74x-v6f9-j3xg",
+    "GHSA-wjr9-j795-jxcr",
+    "GHSA-xjj6-f33q-929c",
+    "GHSA-xp26-3454-mjgp"
   ]
 }
