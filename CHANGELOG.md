@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [16.7.6](https://github.com/vijayg10/ml-testing-toolkit-ui/compare/v16.7.5...v16.7.6) (2026-12-09)
+
 ### [16.7.5](https://github.com/vijayg10/ml-testing-toolkit-ui/compare/v16.7.4...v16.7.5) (2026-10-16)
 
 
