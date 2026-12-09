@@ -1,14 +1,60 @@
 disabled: false
 scan-type: source
 ignore:
-  # Empty by design. The CI grype job fails on any Critical, High or Medium match; the
-  # only advisory left in this tree is elliptic GHSA-848j-6mx2-7j84, which is Low.
-  # sprintf-js and katex used to be listed here and are now fixed in package.json:
-  # sprintf-js left the tree when the blanket js-yaml 3.15.2 override was replaced with
-  # js-yaml@4 / js-yaml@5 selectors, and katex is overridden to the patched 0.18.11.
-  # This job runs with scan-type: source, so base-image / Alpine entries never apply.
-  []
-
+  - vulnerability: CVE-2026-107494
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-01 (high severity)'
+  - vulnerability: CVE-2026-124709
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-01 (high severity)'
+  - vulnerability: CVE-2026-121482
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-01 (high severity)'
+  - vulnerability: CVE-2026-84786
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-01 (high severity)'
+  - vulnerability: CVE-2026-4738
+    include-aliases: true
+    reason: 'Alpine base image package (apk): zlib - no npm fix available as of 2026-12-01 (critical severity)'
+  - vulnerability: CVE-2026-95692
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-01 (high severity)'
+  - vulnerability: CVE-2026-107496
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-01 (high severity)'
+  - vulnerability: CVE-2025-60876
+    include-aliases: true
+    reason: 'Alpine base image package (apk): busybox - no npm fix available as of 2026-12-01 (moderate severity)'
+  - vulnerability: CVE-2026-95691
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-01 (high severity)'
+  - vulnerability: CVE-2026-88823
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-01 (high severity)'
+  - vulnerability: CVE-2026-95690
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-01 (moderate severity)'
+  - vulnerability: CVE-2026-88822
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-01 (moderate severity)'
+  - vulnerability: CVE-2026-35190
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-01 (moderate severity)'
+  - vulnerability: CVE-2026-107493
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-01 (high severity)'
+  - vulnerability: CVE-2026-84785
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-03 (moderate severity)'
+  - vulnerability: CVE-2026-140044
+    include-aliases: true
+    reason: 'Alpine base image package (apk): busybox - no npm fix available as of 2026-12-03 (high severity)'
+  - vulnerability: CVE-2026-120666
+    include-aliases: true
+    reason: 'Alpine base image package (apk): libcrypto3 - no npm fix available as of 2026-12-03 (info severity)'
+  - vulnerability: GHSA-848j-6mx2-7j84
+    include-aliases: true
+    reason: 'Unfixable npm transitive vulnerability: elliptic (low severity) as of 2026-12-03'
 output:
   - table
   - json

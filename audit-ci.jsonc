@@ -15,6 +15,5 @@
     // browserify-sign / create-ecdh, all already at their latest versions, and those
     // polyfills need elliptic for ECDH/ECDSA, so no parent bump removes it either.
     // Low severity, below this config's "moderate" threshold; listed for completeness.
-    "GHSA-848j-6mx2-7j84"
   ]
 }
